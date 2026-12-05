@@ -13,9 +13,6 @@
     <a href="https://aelin-012.github.io/my-portfolio/">
         <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
     </a>&nbsp&nbsp;
-    <a href="https://yoshni-portfolio.blogspot.com/">
-        <img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog"/>
-    </a>
 </p>
 
 </div>
